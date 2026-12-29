@@ -1,19 +1,32 @@
-# patelvcfight
+🎙️ Patel VC Fight Bot
+
+⚙️ Environment Variables
+
+Railway पर Deploy करने के लिए नीचे दी गई सभी Variables को सेट करें।
 
 API_ID=
 API_HASH=
 
-BOT_TOKEN= 
+BOT_TOKEN=
 
+LOGGER_ID=
 
-LOGGER_ID= 
+MONGO_URI=
 
-MONGO_URI=mongodb+srv://patelgyts_db_user:Test%4012345@patel.hf7pz9s.mongodb.net/patel?appName=patel
+OWNER_ID=
 
-OWNER_ID= 
+STRING_SESSION=
 
-STRING_SESSION= 
+🚀 Deployment Instructions
 
+1. GitHub Repository को Railway से Connect करें।
+2. Railway में अपना Project Deploy करें।
+3. Railway Dashboard में Variables सेक्शन खोलें।
+4. ऊपर दी गई सभी Environment Variables की Values भरें।
+5. Deploy / Redeploy करें।
 
-# ye railway pr filp krke dal do vc fight bot chalu ho jayega
+✅ Bot Started
 
+सभी Variables सही होने पर आपका Patel VC Fight Bot चालू हो जाएगा।
+
+Made with ❤️ by PatelGyts
